@@ -1,0 +1,41 @@
+{
+  "apk_path": "storage/uploads/83597ef68728acde_Pixels.ver.3.10.build.147.apks",
+  "extracted_path": "storage/uploads/83597ef68728acde_Pixels.ver.3.10.build.147_extracted",
+  "analysis_result": {
+    "security_mechanisms": [],
+    "premium_features": [],
+    "app_structure": {
+      "dex_files": [],
+      "resources": [],
+      "assets": [],
+      "libs": [],
+      "other_files": []
+    },
+    "protection_levels": {
+      "root_detection": 0,
+      "certificate_pinning": 0,
+      "debug_detection": 0,
+      "emulator_detection": 0,
+      "tamper_detection": 0,
+      "license_validation": 0,
+      "iap_validation": 0,
+      "network_security": 0,
+      "obfuscation": 0
+    },
+    "recommended_injection": "basic_injection",
+    "file_integrity": {},
+    "network_security": {
+      "certificate_pinning_config": {},
+      "network_security_config_file": null,
+      "domain_configs": [],
+      "trust_anchors": [],
+      "cleartext_traffic": false
+    },
+    "permissions": [],
+    "activities": [],
+    "services": [],
+    "receivers": [],
+    "application_info": {}
+  },
+  "timestamp": "2025-12-18T03:17:25.209765"
+}

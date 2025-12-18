@@ -1,0 +1,17 @@
+[0;36m
+################################################################################
+# 🚀 CYBER CRACK PRO v3.0 - Setup Script
+# Multi-language ultra-fast APK cracking system with 100+ features
+################################################################################
+[0m
+[0;34m[→][0m Starting Cyber Crack Pro setup...
+[0;34m[→][0m Project directory: /home/piwwing/bot-tele/cyber-crack-pro
+[0;34m[→][0m Creating project directories...
+[0;32m[✓][0m Directories created successfully
+[0;34m[→][0m Checking prerequisites...
+[0;31m[✗][0m Missing dependencies: java rustc
+Please install the missing dependencies before continuing.
+For Ubuntu/Debian:
+  sudo apt update && sudo apt install -y git docker docker-compose openjdk-11-jdk python3 python3-pip g++ cmake
+  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+  wget -qO- https://golang.org/dl/go1.21.5.linux-amd64.tar.gz | tar xvz -C /usr/local

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/piwwing/bot-tele/cyber-crack-pro/complete_telegram_bot.py", line 374, in <module>
+    async def handle_apk_upload_focused(message: types.Message, state: FSMContext):
+  File "/home/piwwing/.pyenv/versions/3.10.15/lib/python3.10/site-packages/aiogram/dispatcher/event/telegram.py", line 143, in wrapper
+    self.register(callback, *filters, flags=flags, **kwargs)
+  File "/home/piwwing/.pyenv/versions/3.10.15/lib/python3.10/site-packages/aiogram/dispatcher/event/telegram.py", line 77, in register
+    raise UnsupportedKeywordArgument(msg)
+aiogram.exceptions.UnsupportedKeywordArgument: Passing any additional keyword arguments to the registrar method is not supported.
+This error may be caused when you are trying to register filters like in 2.x version of this framework, if it's true just look at correspoding documentation pages.
+Please remove the {'content_types'} arguments from this call.
+
+(background on this error at: https://docs.aiogram.dev/en/dev-3.x/migration_2_to_3.html#filtering-events)

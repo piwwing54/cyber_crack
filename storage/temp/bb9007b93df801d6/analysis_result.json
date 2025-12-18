@@ -1,0 +1,33 @@
+{
+  "request_id": "bb9007b93df801d6",
+  "apk_path": "storage/uploads/bb9007b93df801d6_test_mock.apk",
+  "status": "success",
+  "apk_info": {
+    "file_size": 410,
+    "dex_files": 0,
+    "package_name": "com.example.app",
+    "permissions": []
+  },
+  "detected_protections": [
+    "Root Detection",
+    "Certificate Pinning",
+    "Debug Detection"
+  ],
+  "recommended_bypasses": [
+    "root_bypass",
+    "certificate_pinning_bypass",
+    "debug_detection_bypass"
+  ],
+  "estimated_success_rate": 87,
+  "vulnerabilities": [
+    {
+      "type": "Insecure Data Storage",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Weak Cryptography",
+      "severity": "MEDIUM"
+    }
+  ],
+  "security_score": 45
+}

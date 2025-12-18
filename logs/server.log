@@ -1,0 +1,48 @@
+2025/12/17 12:48:53 🚀 Cyber Crack Pro Web Server starting on port :8080
+2025/12/17 12:51:44 Analysis completed for 520ab6051b23ecd4
+2025/12/17 12:54:34 Analysis completed for 3036a64d33a6121a
+2025/12/17 12:54:47 Cracking failed: {
+  "request_id": "3036a64d33a6121a",
+  "status": "failed",
+  "error": "attempted relative import with no known parent package",
+  "config": {
+    "bypass_login": true,
+    "unlock_iap": true,
+    "game_mods": false,
+    "premium_unlock": true,
+    "security_bypass": true,
+    "license_crack": true,
+    "system_modifications": false,
+    "network_bypass": false,
+    "performance_boost": false,
+    "ai_enhanced_crack": true
+  },
+  "success_metrics": {
+    "processing_time": 0,
+    "stability_score": 0,
+    "features_unlocked": 0
+  }
+}
+2025/12/17 12:55:30 Analysis completed for fc21e242d9d3ad8c
+2025/12/17 12:55:34 Cracking failed: {
+  "request_id": "fc21e242d9d3ad8c",
+  "status": "failed",
+  "error": "attempted relative import with no known parent package",
+  "config": {
+    "bypass_login": true,
+    "unlock_iap": true,
+    "game_mods": false,
+    "premium_unlock": true,
+    "security_bypass": true,
+    "license_crack": false,
+    "system_modifications": false,
+    "network_bypass": false,
+    "performance_boost": false,
+    "ai_enhanced_crack": true
+  },
+  "success_metrics": {
+    "processing_time": 0,
+    "stability_score": 0,
+    "features_unlocked": 0
+  }
+}

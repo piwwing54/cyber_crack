@@ -1,0 +1,33 @@
+{
+  "request_id": "3036a64d33a6121a",
+  "apk_path": "storage/uploads/3036a64d33a6121a_Pixels.ver.3.10.build.147.apks",
+  "status": "success",
+  "apk_info": {
+    "file_size": 10051275,
+    "dex_files": 0,
+    "package_name": "unknown",
+    "permissions": []
+  },
+  "detected_protections": [
+    "Root Detection",
+    "Certificate Pinning",
+    "Debug Detection"
+  ],
+  "recommended_bypasses": [
+    "root_bypass",
+    "certificate_pinning_bypass",
+    "debug_detection_bypass"
+  ],
+  "estimated_success_rate": 87,
+  "vulnerabilities": [
+    {
+      "type": "Insecure Data Storage",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Weak Cryptography",
+      "severity": "MEDIUM"
+    }
+  ],
+  "security_score": 45
+}

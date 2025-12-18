@@ -1,0 +1,12 @@
+🔧 Starting FIXED Cyber Crack Pro v3.0 - Backend API Server...
+📍 Server akan tersedia di: http://localhost:8001
+📋 Endpoints FIXED untuk menerima kedua field: apk_path dan file_path
+🚀 Analysis-Before-Execution System: ACTIVE
+🔄 Two-Step Process: ANALYSIS → EXECUTION
+⚠️  Error 422 FIXED - API siap menerima permintaan dengan benar!
+INFO:     Started server process [12917]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
